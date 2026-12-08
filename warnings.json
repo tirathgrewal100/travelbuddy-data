@@ -1,5 +1,132 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-17",
- "alerts": []
+ "updated_at": "2026-12-07",
+ "alerts": [
+  {
+   "id": "mumbai-landslide-2026-12-04-news",
+   "type": "landslide",
+   "severity": "warning",
+   "destinations": [
+    "mumbai"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-04",
+   "end": "2026-12-07",
+   "reason": {
+    "en": "News reports a landslide in Mumbai (Mid-Day, 4 Dec). Check before you travel.",
+    "pa": "ਮੁੰਬਈ ਵਿੱਚ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੀ ਖ਼ਬਰ (Mid-Day, 4 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "मुंबई में भूस्खलन की ख़बर (Mid-Day, 4 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Mid-Day",
+   "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUkZGbWx0YXV5eGQxTXQ4R3FuNDVXX2FLQTJ6VndEbEVXbzE0Wk9tcUxZaHJMYTBnbDIyYjA3VTVtbzdMU3FTQnFuazdvaW5xdjVEcnR2YzFkMXBPWGlQN0FuUkdPdXBnR3VtVkpJcV9VODIzSU5mOXA0ZzNZYlo0ZzZOazVySzNfWGEyQzlXenM2NVRsd1VSaDMwQkhDTVU1R0cxM1VCS203SUVPeHAzNzUteWdrMjE5Q09ZZEEyRElJLTBFdEk4QnI0TEFiUm1XaVFaR0ZnWFBFQkp2TXM4?oc=5",
+   "checked": "2026-12-07",
+   "headline": "Mumbai-Pune rail services hit by landslide amid heavy rains as Central Railway cancels and diverts trains"
+  },
+  {
+   "id": "mumbai-road-closure-2026-12-04-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "mumbai"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-04",
+   "end": "2026-12-07",
+   "reason": {
+    "en": "News reports a road closure in Mumbai (Dainik Jagran MP CG, 4 Dec). Check before you travel.",
+    "pa": "ਮੁੰਬਈ ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (Dainik Jagran MP CG, 4 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "मुंबई में सड़क बंद होने की ख़बर (Dainik Jagran MP CG, 4 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Dainik Jagran MP CG",
+   "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM1dXVG1QaGhZbmExTmhBbXFKVWVBQ1YzMU1YUWpjZE1wdVQ1MTBGOTRDWjdpQU1CcmdheHdialk0Rmh5djRFTFpvZ2ZGWld0NXVkWjlTRnpQcTlPSXF4VTN3X3lkMkJwU0s4cXlLWXFSN0ZRb01xdHNTY2ZuTkxwVDE0U2EzWkxnelpwd3pUVjFVa0hWYzNLZk12VkljQmhIaGxqdlk3T3E4VVk0SGFsZjJpcHdCZ2lTZXczM2UyTWFMdHpGendZc2NNM0xkb3hEclE?oc=5",
+   "checked": "2026-12-07",
+   "headline": "Indian Racing Festival: Navi Mumbai Roads Closed, Traffic Diversions Announced"
+  },
+  {
+   "id": "shimla-landslide-2026-12-05-news",
+   "type": "landslide",
+   "severity": "warning",
+   "destinations": [
+    "shimla"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "reason": {
+    "en": "News reports a landslide in Shimla (jeevanutsahnews.in, 5 Dec). Check before you travel.",
+    "pa": "ਸ਼ਿਮਲਾ ਵਿੱਚ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੀ ਖ਼ਬਰ (jeevanutsahnews.in, 5 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "शिमला में भूस्खलन की ख़बर (jeevanutsahnews.in, 5 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "jeevanutsahnews.in",
+   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT05lSVVmY3I3bzZnN0tSb1VscXJuN3FiQzhVMFZETkhKTjQ1WFhqWGh0OUhVWTRtQzBVMl85ZTdvaGcxc1JobGcwLUVNWG1LdV9iMEhWeDZ6eHEwOHVSWkduLUd1ZVkyQlZIQ3g4WGxSWm9NYTBodTNuS3ViN0d5enFvamlLcnphOTUyX0hLRWMzLTZZVnkzNDZmV1c3RlZSc3c?oc=5",
+   "checked": "2026-12-07",
+   "headline": "shimla-janglikh-bridge-landslide-road-blocked"
+  },
+  {
+   "id": "srinagar-road-closure-2026-12-05-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "srinagar"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "reason": {
+    "en": "News reports a road closure in Srinagar (Asian Mail, 5 Dec). Check before you travel.",
+    "pa": "ਸ੍ਰੀਨਗਰ ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (Asian Mail, 5 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "श्रीनगर में सड़क बंद होने की ख़बर (Asian Mail, 5 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Asian Mail",
+   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNjZLaWQxWDdPNi1kSHV2aWNBTHMzMWRlaGtoV1BjT19WajFlQU4zVmhWNkp5OFlnT1BmZ2JOaG50WWtJSWEyUlFfcmZ0S2pHYUIxVTlpcWEwUWtLclBIRUhtSHNieFpPMWVwSDc4YUR3N0xIRnE4aTRaMlRMUkNWOEhxLTlPalRSZ1lWd0NYZTJYNGN0Vk9zcjZ2S0lqZWhHZTBOWnNsdExRbjZHX0duNGwtSmFrZ3df?oc=5",
+   "checked": "2026-12-07",
+   "headline": "Fresh Snowfall Intensifies Across Kargil, Drass; Strategic Srinagar–Leh Highway Closed"
+  },
+  {
+   "id": "shimla-road-closure-2026-12-06-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "shimla"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-06",
+   "end": "2026-12-09",
+   "reason": {
+    "en": "News reports a road closure in Shimla (Gulf News, 6 Dec). Check before you travel.",
+    "pa": "ਸ਼ਿਮਲਾ ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (Gulf News, 6 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "शिमला में सड़क बंद होने की ख़बर (Gulf News, 6 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Gulf News",
+   "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVnZTdFc3Z1VtUWRnakp6WjN1Q1NmaldpbFdCTVJIUTVqOXhZcF9xcVE0ekplQjQyNXpaa0dQUlVLN2NuZjE4LVR5WllodENFN19qUE5qd3I0YVZVT1UzbVV2RVlvbEUxb0J1cmFRZ2EzT3haYUQ2M1dSMy0tZ1lHMFFFbjJNU2ZkRnVfYkpYc0Z4RUdVY2FuRG5qaTZnSGVvUHVwVXZHOTZBQU1YQ01Fc0Z2YjFmVnR3QnE4eHcwRGUtZ3pwd1phZER3MNIB4AFBVV95cUxNQkFaWUFsU3JibWlZVE1HWVUyUG9YMDVVMGoyMFNDOTk0RjB0eG1BUXNlUk42NXhhWTh0dVRxYWlsRXhuQnNseDJjQ094MmVLcUdQODlueHpwZHI0TDhNNTdHMGtScGRPekhCRGl1aUtuNUk2X3lLb3VqaFo2bFVvSThtaVhPUnQ4d000blJ4d09UY2xaZ3pNcHhSTWt3RWRrLXRzS2IxbWZXMzlLRWliVTlvS0dRWHFuWDc2dUo2Zkl5OHd1Tk1kRThHV21lWjE2Nzkya2dRT0J3SExPSHVEbQ?oc=5",
+   "checked": "2026-12-07",
+   "headline": "India’s winter getaway: Snowfall draws tourists to Shimla, roads blocked in Himachal"
+  },
+  {
+   "id": "spiti-road-closure-2026-12-06-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "spiti"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-06",
+   "end": "2026-12-09",
+   "reason": {
+    "en": "News reports a road closure in Spiti (Kaza) (The Tribune, 6 Dec). Check before you travel.",
+    "pa": "ਸਪੀਤੀ (ਕਾਜ਼ਾ) ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (The Tribune, 6 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "स्पीति (काज़ा) में सड़क बंद होने की ख़बर (The Tribune, 6 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "The Tribune",
+   "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGNUMlRVXzdrTG41SmQ5RHpxeFJURkRjNXhKNGtKUlVMUkJPelU1QjF1Z1R4TVd5cXJGRDFrVVJoM3RTb1hhUlNkXzhRb0VCR1lxbFdwUGNsbkpWbWVBOGQ5MXU5QUNkWmJ4ZUszWFJHaExKYVpVZUhkeFN0dUtYb0dIajZGM0NZS0VSUmx6VS1xWDl3LXh5M3Q1SWhBaE43VGxFWUhOOS1pU2QxLVlxbnV0Vk14Z9IBugFBVV95cUxPU0RVVTVtZ2dqRzdjRnVwazVFWGlJdGNibXo1WWQzTy1lSXR2RU9QUVZoQkZNQm1seTE2TjZFRWR6bDQ3QWZWTnJ1TXZEMjI4VU15azVDaXd1RVBRVDZ0MHZFMHRTX1o3MmRrTUJSQ3g3N1EtWk9zZ1RaZzVmOXVGZFE4NC03aDZfU2F2VEVjdVFmOTBrRlBuaGVUN3p3bUx3M05oODZieHFjRjdpci1zRS1Ea21hdW1fNEE?oc=5",
+   "checked": "2026-12-07",
+   "headline": "Snowfall brings Himachals Lahaul-Spiti to a standstill, 137 roads closed"
+  }
+ ]
 }
