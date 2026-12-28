@@ -46,6 +46,27 @@
    "headline": "White Christmas in Manali, 172 roads closed in Himachal | Hindustan Times"
   },
   {
+   "id": "srinagar-landslide-2026-12-26-news",
+   "type": "landslide",
+   "severity": "warning",
+   "destinations": [
+    "srinagar"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-26",
+   "end": "2026-12-29",
+   "reason": {
+    "en": "News reports a landslide in Srinagar (Kashmir Independent Media Service, 26 Dec). Check before you travel.",
+    "pa": "ਸ੍ਰੀਨਗਰ ਵਿੱਚ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੀ ਖ਼ਬਰ (Kashmir Independent Media Service, 26 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "श्रीनगर में भूस्खलन की ख़बर (Kashmir Independent Media Service, 26 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Kashmir Independent Media Service",
+   "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnFwa3o5cGxBZ0JJbUxhYldYVFdxbEdfUTdYMnprR3BMMGFxT2ZWakhhLTlVT3ZqZEtTQ0N0TmlCc1VxY29kZ0NUeDB2OU9TN0JzQVlwOVdDMHNhLVluQm0wSndmdEZTVWZrYWoxSUs3S2FYZ3FHLU9JWURVUFZ4aGJuZDNqXy15ZlB3R3NRdld5UFdDYUNhY3cwZ2hNeHA4OWN0V1NVc0NYdw?oc=5",
+   "checked": "2026-12-29",
+   "headline": "Jammu-Srinagar Highway closed due to landslides, road cracks near Kishtwari Pather"
+  },
+  {
    "id": "srinagar-road-closure-2026-12-27-news",
    "type": "road_closure",
    "severity": "warning",
@@ -65,6 +86,48 @@
    "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd291UG9FTjJyNk1PX3VIemdkVlVmOUhydFIzTFhHZ2prTkhqZ0VxQ1YwcDNiNjFDalhpY1JhcXA2Qktsb0E0NG54TjZKZGVkLUNJa0pqQVRSb29TN0JFZWtWSTBQdDVxeDJaUV93Wlp2S2xwN1N5N3BDTHg3LWc2UU15QTJzT0o4ZHhPN2xVZjZra2FNREVySzIyckN5U1YyV0p6N1NB?oc=5",
    "checked": "2026-12-29",
    "headline": "Video | Jammu-Srinagar Highway Closed After Heavy Snowfall, Hundreds Stranded"
+  },
+  {
+   "id": "katra-road-closure-2026-12-28-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "katra"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "reason": {
+    "en": "News reports a road closure in Katra (Vaishno Devi) (Daily Excelsior, 28 Dec). Check before you travel.",
+    "pa": "ਕਟੜਾ (ਵੈਸ਼ਨੋ ਦੇਵੀ) ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (Daily Excelsior, 28 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "कटरा (वैष्णो देवी) में सड़क बंद होने की ख़बर (Daily Excelsior, 28 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Daily Excelsior",
+   "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGZ5Ujh0aWZDaTJEWk5WMnpCVDBicUxpVUlEdUxERm5UaUJtN0d5cTBrMTVKSHljNEpBVldWNWE4VEp0amIySlNUMG5zcVU1ejktNmc5N1hTajFhVFYtMzhib05xSklZYTFrdGR0MnJ2dWtCcGZoYU05cnE0NVBYQTA1bkdNQ1N4bWVTZjdtX2NuYXJOUEw1S25zYlhsaXBBMW5qN3ZZSlp2MFZLYmZnWtIBtAFBVV95cUxPMjFFQjZ0SUpMaU1TM19mT0RnSlhyVTJkUk40dVc5b1V5RGk2alRvaU9OT1Z1SUI1aXVTU3lqSjU2UnVFYzA1WWNXUks3cWtxNDZqNWotMlBCeVJVUklyTG1tSF9tWkNpdUlYeWJLNnZjNUFGYXRoc1AtLWhaX0Rxc0c1eS10bVJEbWZxUnBObzNvMERUWTJXSWJadjlyUThrUXNtYUlDWmZHMDlqa0JWZ3ZvOXc?oc=5",
+   "checked": "2026-12-29",
+   "headline": "Thousands of passengers, pilgrims stranded at Jammu, Katra as NH blocked; boy dies"
+  },
+  {
+   "id": "katra-snow-2026-12-28-news",
+   "type": "snow",
+   "severity": "severe",
+   "destinations": [
+    "katra"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "reason": {
+    "en": "News reports heavy snow or people stranded in Katra (Vaishno Devi) (Mathrubhumi English, 28 Dec). Check before you travel.",
+    "pa": "ਕਟੜਾ (ਵੈਸ਼ਨੋ ਦੇਵੀ) ਵਿੱਚ ਭਾਰੀ ਬਰਫ਼ਬਾਰੀ ਜਾਂ ਫਸੇ ਲੋਕਾਂ ਦੀ ਖ਼ਬਰ (Mathrubhumi English, 28 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "कटरा (वैष्णो देवी) में भारी बर्फ़बारी या फँसे लोगों की ख़बर (Mathrubhumi English, 28 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Mathrubhumi English",
+   "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVxNkZEbFhWUkY3d3FGSnh2eE9nOWRKR2J6Tl9ZejRlbnUyV1RXenZqY1NERjBfYlBRcmV2Skd4Nm1Ib3dtVXlPZlFOUUZFLU1vOG1wN2Y5Sk5VQ1hsVWZCU3otcXIzN05WaFIzMzlidU51bDhQRFpuT2FKUDBjOFk2Xzh6blpTYUNfcnZwVVMxcXZtUFJMbVptYk02QUNNelHSAacBQVVfeXFMTUJkbHF1d0NTVmlUU0haU2tlNGx4TjB1OU5Yb3ZKb056ZTJDb2lqWVdzcmdhLUxHTUNENjAyYzhqSGU3OW9pdmVNTmFhVXl0Zkt3RllvUGFKRVpJZmxxVV9icWN1V3VVS2lwb1pfaTZTRTdMT1dGc0c1VzlOczV5UF9hMGtWeHhtYm5hY1pXWEY2ZkREaF9pX2tJSWo4REJKcU5JRTN5bTA?oc=5",
+   "checked": "2026-12-29",
+   "headline": "Vaishno Devi pilgrimage suspended amid rain, snowfall in Jammu and Kashmir; devotees stranded in Katra"
   },
   {
    "id": "srinagar-landslide-2026-12-28-news",
