@@ -46,6 +46,27 @@
    "headline": "White Christmas in Manali, 172 roads closed in Himachal | Hindustan Times"
   },
   {
+   "id": "spiti-road-closure-2026-12-26-news",
+   "type": "road_closure",
+   "severity": "warning",
+   "destinations": [
+    "spiti"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-26",
+   "end": "2026-12-29",
+   "reason": {
+    "en": "News reports a road closure in Spiti (Kaza) (The Tribune, 26 Dec). Check before you travel.",
+    "pa": "ਸਪੀਤੀ (ਕਾਜ਼ਾ) ਵਿੱਚ ਸੜਕ ਬੰਦ ਹੋਣ ਦੀ ਖ਼ਬਰ (The Tribune, 26 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "स्पीति (काज़ा) में सड़क बंद होने की ख़बर (The Tribune, 26 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "The Tribune",
+   "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmJ6OXRCc2l2V3o1Q1R5MlhEclBxSjVVRVBtaTVXN2pvblBsaWlwYS10WC1wOGxuNzZYUXBfbUZ5MVp0UEhQQzZiMG5mNmdZdmdGb08tWDlpSmJ6VFE3cWwzOThqNnNSSDlqRUppM2FZTWNmY0NFRVpzX3JpQ1IxZVZCV0RsTUhjeC0tYnN2V3Z2X3o1UnBjMGEzNjNaZGxRQjdLRFNqbVBsRGd2QmJUT0tXREXSAbgBQVVfeXFMTU9lTmN0VmswS2UyMDEyLW1mWUxNWUF6QUJvMGo3bklrUDBvMVp6Y2l6ZUFXQ3pTUzlzUjl5Tm1jNDZYTlBoNFBJc0VCX3J1V3JqWk5qaW5wbDUzVXJjc3JnTWg4MUUzUWpHZkxpVjh3TE9ZX2lBRHBzQi1DWVZVMEcwS3JkM0pVSDVNZHo4Y1FBX0V3dGxocm9kZ2xDTVFFb29mcURDQTRHX3FKTDRJdEh1S1hSNGxxZw?oc=5",
+   "checked": "2026-12-29",
+   "headline": "Heavy snowfall paralyses normal life in Lahaul-Spiti; 151 roads blocked"
+  },
+  {
    "id": "srinagar-landslide-2026-12-26-news",
    "type": "landslide",
    "severity": "warning",
@@ -128,6 +149,27 @@
    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemVxNkZEbFhWUkY3d3FGSnh2eE9nOWRKR2J6Tl9ZejRlbnUyV1RXenZqY1NERjBfYlBRcmV2Skd4Nm1Ib3dtVXlPZlFOUUZFLU1vOG1wN2Y5Sk5VQ1hsVWZCU3otcXIzN05WaFIzMzlidU51bDhQRFpuT2FKUDBjOFk2Xzh6blpTYUNfcnZwVVMxcXZtUFJMbVptYk02QUNNelHSAacBQVVfeXFMTUJkbHF1d0NTVmlUU0haU2tlNGx4TjB1OU5Yb3ZKb056ZTJDb2lqWVdzcmdhLUxHTUNENjAyYzhqSGU3OW9pdmVNTmFhVXl0Zkt3RllvUGFKRVpJZmxxVV9icWN1V3VVS2lwb1pfaTZTRTdMT1dGc0c1VzlOczV5UF9hMGtWeHhtYm5hY1pXWEY2ZkREaF9pX2tJSWo4REJKcU5JRTN5bTA?oc=5",
    "checked": "2026-12-29",
    "headline": "Vaishno Devi pilgrimage suspended amid rain, snowfall in Jammu and Kashmir; devotees stranded in Katra"
+  },
+  {
+   "id": "spiti-snow-2026-12-28-news",
+   "type": "snow",
+   "severity": "warning",
+   "destinations": [
+    "spiti"
+   ],
+   "places": [],
+   "routes": [],
+   "start": "2026-12-28",
+   "end": "2026-12-31",
+   "reason": {
+    "en": "News reports heavy snow or people stranded in Spiti (Kaza) (Himachal Scape, 28 Dec). Check before you travel.",
+    "pa": "ਸਪੀਤੀ (ਕਾਜ਼ਾ) ਵਿੱਚ ਭਾਰੀ ਬਰਫ਼ਬਾਰੀ ਜਾਂ ਫਸੇ ਲੋਕਾਂ ਦੀ ਖ਼ਬਰ (Himachal Scape, 28 ਦਸੰਬਰ)। ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਜਾਂਚ ਕਰੋ।",
+    "hi": "स्पीति (काज़ा) में भारी बर्फ़बारी या फँसे लोगों की ख़बर (Himachal Scape, 28 दिसंबर)। जाने से पहले जाँच लें।"
+   },
+   "source_name": "Himachal Scape",
+   "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVXdhOHdaNkxwZHg0RXFzdmlDeUJEQ2V6XzkzTk9LdUh0ZzZRT2dEekFoekc0NmZhc0F4RU45RmxSeUN3aHpGaXlYdTFLN3ZwX0VlU3d4YlBMX1NTNDJTcktlcVhDc1VJbk9fak11QU1QLXIydU5KQWhWb3ZVYVVSbjdoOE9QZGtSbk9YSE9Ia2sxTjlOVlR0Y3NHRm5qOGQxU05hdjRmNkpFdWlKNVk2VklJNG5XQQ?oc=5",
+   "checked": "2026-12-29",
+   "headline": "Heavy snowfall paralyses life in tribal belts; roads disrupted in Lahaul-Spiti"
   },
   {
    "id": "srinagar-landslide-2026-12-28-news",
